@@ -36,10 +36,6 @@ The original dataset contains 70,000 records. After removing records flagged by 
 | `health_risk_prediction.py` | Python script version of the analysis. |
 | `Health_Risk_Prediction.pbix` | Power BI report with Overview, Risk Factors, and Patient Segments pages. |
 | `Health_Risk_Prediction_Documentation.pdf` | Project documentation in PDF format. |
-| `Health_Risk_Prediction_Documentation.docx` | Editable project documentation. |
-| `Overview.png` | Screenshot of the Overview dashboard page. |
-| `Risk Factors.png` | Screenshot of the Risk Factors dashboard page. |
-| `Patient Segments.png` | Screenshot of the Patient Segments dashboard page. |
 
 ## Tools and Libraries
 
