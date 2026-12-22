@@ -14,7 +14,7 @@ The original dataset contains 70,000 records. After removing records flagged by 
 
 ### Overview
 
-<img width="1076" height="637" alt="Overview" src="https://github.com/user-attachments/assets/f2617f3a-282c-441c-a7ab-6bb1c943ec17" />
+<img width="1076" height="637" alt="Overview" src="https://github.com/user-attachments/assets/36d22ba5-2a98-42ce-8e28-9c4bdb6510eb" />
 
 
 ### Risk Factors
